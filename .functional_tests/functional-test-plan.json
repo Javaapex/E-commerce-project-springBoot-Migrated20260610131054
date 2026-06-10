@@ -1,0 +1,369 @@
+{
+  "strategy": "template_rendered_from_project_profile",
+  "planning": {
+    "mode": "deterministic_profile",
+    "llmEnhanced": false,
+    "schemaVersion": "functional-test-plan.v1",
+    "message": "Generated from static project analysis and stable templates. LLM enhancement can add richer user-flow actions when enabled.",
+    "llmProvider": "groq",
+    "llmMessage": "LLM returned no valid additional functional tests; deterministic plan retained."
+  },
+  "tests": [
+    {
+      "name": "GET /admin/index returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/admin/index",
+      "expectedStatus": 200,
+      "status": "failed"
+    },
+    {
+      "name": "GET /admin/login returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/admin/login",
+      "expectedStatus": 200,
+      "status": "passed"
+    },
+    {
+      "name": "GET /admin/ returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/admin/",
+      "expectedStatus": 200,
+      "status": "passed"
+    },
+    {
+      "name": "GET /admin/categories returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/admin/categories",
+      "expectedStatus": 200,
+      "status": "passed"
+    },
+    {
+      "name": "POST /admin/categories returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "POST",
+      "path": "/admin/categories",
+      "expectedStatus": 200,
+      "status": "passed"
+    },
+    {
+      "name": "POST /admin/categories/delete returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "POST",
+      "path": "/admin/categories/delete",
+      "expectedStatus": 200,
+      "status": "passed"
+    },
+    {
+      "name": "POST /admin/categories/update returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "POST",
+      "path": "/admin/categories/update",
+      "expectedStatus": 200,
+      "status": "passed"
+    },
+    {
+      "name": "GET /admin/products returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/admin/products",
+      "expectedStatus": 200,
+      "status": "passed"
+    },
+    {
+      "name": "GET /admin/products/add returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/admin/products/add",
+      "expectedStatus": 200,
+      "status": "failed"
+    },
+    {
+      "name": "POST /admin/products/add returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "POST",
+      "path": "/admin/products/add",
+      "expectedStatus": 200,
+      "status": "passed"
+    },
+    {
+      "name": "GET /admin/products/update/{id} returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/admin/products/update/{id}",
+      "expectedStatus": 200,
+      "status": "passed"
+    },
+    {
+      "name": "POST /admin/products/update/{id} returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "POST",
+      "path": "/admin/products/update/{id}",
+      "expectedStatus": 200,
+      "status": "passed"
+    },
+    {
+      "name": "POST /admin/products/delete returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "POST",
+      "path": "/admin/products/delete",
+      "expectedStatus": 200,
+      "status": "passed"
+    },
+    {
+      "name": "POST /admin/products returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "POST",
+      "path": "/admin/products",
+      "expectedStatus": 200,
+      "status": "passed"
+    },
+    {
+      "name": "GET /admin/customers returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/admin/customers",
+      "expectedStatus": 200,
+      "status": "passed"
+    },
+    {
+      "name": "GET /admin/profileDisplay returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/admin/profileDisplay",
+      "expectedStatus": 200,
+      "status": "passed"
+    },
+    {
+      "name": "POST /admin/updateuser returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "POST",
+      "path": "/admin/updateuser",
+      "expectedStatus": 200,
+      "status": "failed"
+    },
+    {
+      "name": "GET /403 returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/403",
+      "expectedStatus": 200,
+      "status": "passed"
+    },
+    {
+      "name": "GET /register returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/register",
+      "expectedStatus": 200,
+      "status": "passed"
+    },
+    {
+      "name": "GET /buy returns success",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/buy",
+      "expectedStatus": 200,
+      "status": "passed"
+    },
+    {
+      "name": "UI route /views/403.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/views/403.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /views/adminhome.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/views/adminhome.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /views/adminlogin.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/views/adminlogin.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /views/cartproduct.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/views/cartproduct.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /views/categories.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/views/categories.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /views/displaycustomers.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/views/displaycustomers.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /views/index.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/views/index.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /views/products.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/views/products.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /views/productsadd.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/views/productsadd.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "name": "UI route /views/productsupdate.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/views/productsupdate.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /views/register.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/views/register.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /views/updateprofile.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/views/updateprofile.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /views/uproduct.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/views/uproduct.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "UI route /views/userlogin.jsp loads",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/views/userlogin.jsp",
+      "assertions": [
+        {
+          "type": "pageLoad"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "name": "Spring MVC application context loads",
+      "tool": "MOCK_MVC",
+      "type": "mvc",
+      "path": "/",
+      "expectedStatus": 200,
+      "status": "failed"
+    }
+  ]
+}

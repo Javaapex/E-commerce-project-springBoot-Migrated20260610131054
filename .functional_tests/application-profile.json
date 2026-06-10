@@ -1,0 +1,144 @@
+{
+  "applicationType": "JSP_UI",
+  "frameworkSignals": {
+    "springBoot": true,
+    "restController": false,
+    "mvcController": true,
+    "uiFramework": "JSP",
+    "legacyEnterprise": false,
+    "openApiSpec": null,
+    "springBootPackage": "com.jtspringproject.JtSpringProject"
+  },
+  "recommendedFunctionalTools": [
+    "MOCK_MVC",
+    "PLAYWRIGHT"
+  ],
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/admin/index"
+    },
+    {
+      "method": "GET",
+      "path": "/admin/login"
+    },
+    {
+      "method": "GET",
+      "path": "/admin/"
+    },
+    {
+      "method": "GET",
+      "path": "/admin/categories"
+    },
+    {
+      "method": "POST",
+      "path": "/admin/categories"
+    },
+    {
+      "method": "POST",
+      "path": "/admin/categories/delete"
+    },
+    {
+      "method": "POST",
+      "path": "/admin/categories/update"
+    },
+    {
+      "method": "GET",
+      "path": "/admin/products"
+    },
+    {
+      "method": "GET",
+      "path": "/admin/products/add"
+    },
+    {
+      "method": "POST",
+      "path": "/admin/products/add"
+    },
+    {
+      "method": "GET",
+      "path": "/admin/products/update/{id}"
+    },
+    {
+      "method": "POST",
+      "path": "/admin/products/update/{id}"
+    },
+    {
+      "method": "POST",
+      "path": "/admin/products/delete"
+    },
+    {
+      "method": "POST",
+      "path": "/admin/products"
+    },
+    {
+      "method": "GET",
+      "path": "/admin/customers"
+    },
+    {
+      "method": "GET",
+      "path": "/admin/profileDisplay"
+    },
+    {
+      "method": "POST",
+      "path": "/admin/updateuser"
+    },
+    {
+      "method": "GET",
+      "path": "/403"
+    },
+    {
+      "method": "GET",
+      "path": "/register"
+    },
+    {
+      "method": "GET",
+      "path": "/buy"
+    },
+    {
+      "method": "GET",
+      "path": "/login"
+    },
+    {
+      "method": "GET",
+      "path": "/"
+    },
+    {
+      "method": "GET",
+      "path": "/user/products"
+    },
+    {
+      "method": "POST",
+      "path": "/newuserregister"
+    },
+    {
+      "method": "GET",
+      "path": "/profileDisplay"
+    },
+    {
+      "method": "POST",
+      "path": "/updateuser"
+    }
+  ],
+  "uiRoutes": [
+    "/views/403.jsp",
+    "/views/adminhome.jsp",
+    "/views/adminlogin.jsp",
+    "/views/cartproduct.jsp",
+    "/views/categories.jsp",
+    "/views/displaycustomers.jsp",
+    "/views/index.jsp",
+    "/views/products.jsp",
+    "/views/productsadd.jsp",
+    "/views/productsupdate.jsp",
+    "/views/register.jsp",
+    "/views/updateprofile.jsp",
+    "/views/uproduct.jsp",
+    "/views/userlogin.jsp"
+  ],
+  "runtime": {
+    "requiresServerStartup": true,
+    "defaultPort": 8080,
+    "allocatedPort": 59902,
+    "baseUrl": "http://localhost:59902"
+  }
+}
